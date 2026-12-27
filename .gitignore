@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.pt
+runtime_state.json
+config.json
+config.local.json
+runtime_launcher.log
+runtime_logs/
+diagnostics/
+output/
+build/
+dist/
+*.egg-info/
+.ruff_cache/
